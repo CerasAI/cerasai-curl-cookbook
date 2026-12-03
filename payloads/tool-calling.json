@@ -1,0 +1,30 @@
+{
+  "model": "zai-org/GLM-5.3",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Look up the status of order ORD-4021."
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "get_order_status",
+        "description": "Retrieve order shipping status by ID.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "order_id": {
+              "type": "string",
+              "description": "Order identifier such as ORD-4021"
+            }
+          },
+          "required": ["order_id"]
+        }
+      }
+    }
+  ],
+  "tool_choice": "auto",
+  "max_tokens": 256
+}

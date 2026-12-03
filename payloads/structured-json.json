@@ -1,0 +1,27 @@
+{
+  "model": "Qwen/Qwen3.8-27B",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Extract product name and currency from: 'CerasAI prepaid inference credits in USD'."
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "product_extract",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "product": { "type": "string" },
+          "currency": { "type": "string" }
+        },
+        "required": ["product", "currency"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "reasoning_effort": "none",
+  "max_tokens": 256
+}

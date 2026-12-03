@@ -1,0 +1,21 @@
+{
+  "name": "cerasai-curl-cookbook",
+  "version": "1.0.0",
+  "description": "Copy-pasteable cURL and JSON payload recipes for the CerasAI Inference API (/v1/models, /v1/chat/completions, /v1/messages).",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/cookbook.test.mjs"
+  },
+  "keywords": [
+    "cerasai",
+    "curl",
+    "cookbook",
+    "api-recipes",
+    "openai-compatible",
+    "anthropic-compatible"
+  ],
+  "license": "MIT"
+}

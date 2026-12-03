@@ -1,0 +1,10 @@
+{
+  "model": "moonshotai/Kimi-K3.1-Pro",
+  "max_tokens": 256,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Summarize why zero-content request logging matters for enterprise AI APIs."
+    }
+  ]
+}

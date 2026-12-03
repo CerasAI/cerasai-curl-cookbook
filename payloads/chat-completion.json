@@ -1,0 +1,10 @@
+{
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Explain exponential backoff with jitter in two sentences."
+    }
+  ],
+  "max_tokens": 256
+}
