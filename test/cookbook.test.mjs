@@ -17,8 +17,9 @@ const LIVE_MODELS = new Set([
   "zai-org/GLM-5.3-Flash",
   "deepseek-ai/DeepSeek-V4.1-Flash-1017",
   "zai-org/GLM-5.3",
-  "Qwen/Qwen3.8-27B",
-  "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
+  "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast",
+  "zai-org/GLM-5.3-Fast",
+  "zai-org/GLM-5.3-Flash-Fast",
   "moonshotai/Kimi-K3.1-Pro",
 ]);
 
@@ -33,6 +34,7 @@ test("all JSON payloads are valid, reference active live models, and conform to 
     assert.ok(Number.isInteger(payload.max_tokens) && payload.max_tokens > 0, `${file}: max_tokens invalid`);
     if (file === "vision.json") {
       assert.notEqual(payload.model, "zai-org/GLM-5.3", "vision payload must use a vision-capable model");
+      assert.notEqual(payload.model, "zai-org/GLM-5.3-Fast", "vision payload must use a vision-capable model");
     }
     if (file === "tool-calling.json") {
       assert.equal(payload.tools[0].function.parameters.type, "object");
